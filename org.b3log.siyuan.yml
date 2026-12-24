@@ -50,8 +50,8 @@ modules:
       - type: archive
         dest: siyuan
         only-arches: [x86_64]
-        url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux.tar.gz
-        sha256: dc0dcc6137604942661d53d03fc82a085825b54fc7d36f0e3f267e0fecb4bf8c
+        url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux.tar.gz
+        sha256: e439b4f3071fe77bc9c48c66090cf25432d3208c856099bde7b7b05f84e24119
         x-checker-data:
           is-main-source: true
           type: anitya
@@ -61,8 +61,8 @@ modules:
       - type: archive
         dest: siyuan
         only-arches: [aarch64]
-        url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux-arm64.tar.gz
-        sha256: 69263809c1bda092aecbec6b0e82894efedfb0edb8e01b9f85799a892430d27e
+        url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux-arm64.tar.gz
+        sha256: 5c5fb07e9a365d2d2d224f336a3247a209463cb3b6e69047c3605341fc444620
         x-checker-data:
           type: anitya
           project-id: 358424
